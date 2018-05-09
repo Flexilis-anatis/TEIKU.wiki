@@ -5,5 +5,5 @@ Contains all the really low-level stuff even most basic GUI-stuff needs. At the 
 
 ***
 
-<h3><a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Directory: source/gui/base">|base<br></a>
+<h3><a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Directory:-source-gui-base">|base<br></a>
 <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-base-item.cpp-item.h">|&emsp;File: item.cpp/.h</a><br></h3>
