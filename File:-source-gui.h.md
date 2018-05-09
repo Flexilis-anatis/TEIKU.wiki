@@ -3,7 +3,9 @@
 
 Includes all files in the source/gui directory.
 
+***
+
 Exact includes:<br>
-&emsp;``#include "gui/base/item.h"``<br>
-&emsp;``#include "gui/image.h"``<br>
-&emsp;``#include "gui/text.h"``
+&emsp;<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-base-item.cpp-item.h">`#include "gui/base/item.h"`</a><br>
+&emsp;<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-image.cpp-image.h">`#include "gui/image.h"`</a><br>
+&emsp;<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-text.cpp-text.h">`#include "gui/text.h"`</a>
