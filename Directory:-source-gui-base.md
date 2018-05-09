@@ -3,6 +3,8 @@
 
 Contains all the really low-level stuff even most basic GUI-stuff needs. At the time of writing, all it contains is the base GUI class, in <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-base-item.cpp-item.h">item.cpp/.h</a>
 
+<h3>Parent: <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Directory:-source-gui-base">Directory: gui</a></h3>
+
 ***
 
 <h3><a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Directory:-source-gui-base">|base<br></a>
