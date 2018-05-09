@@ -1,6 +1,8 @@
 <h2>TEIKU Class: gui::Item</h2>
 <h6>Last Updated: 09/05/2018</h6>
 
+An overview of the `gui::Item` class. File: <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-base-item.cpp-item.h">item.h</a>
+
 Hint: check the header files for documention on every method and property.<br><br>
 <a href="https://github.com/RubberDuckyMaster/TEIKU/blob/master/source/gui/base/item.h">![DocCapture](https://github.com/RubberDuckyMaster/test-repo/blob/master/Doc.%20Capture.PNG)</a>
 <br>
