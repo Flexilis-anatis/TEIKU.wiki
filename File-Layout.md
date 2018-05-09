@@ -11,5 +11,5 @@ Main layout of the project. Design skills 32,768/10, eh?
 |&emsp;|&emsp;|&emsp;|&emsp;File: item.cpp/.h<br>
 |&emsp;|&emsp;|&emsp;File: image.cpp/.h<br>
 |&emsp;|&emsp;|&emsp;File: text.cpp/.h<br>
-|&emsp;|&emsp;<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui.h">File: gui.h</a><br>
-|&emsp;<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-main.cpp">File: main.cpp</a>
+<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui.h">|&emsp;|&emsp;File: gui.h</a><br>
+<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-main.cpp">|&emsp;File: main.cpp</a>
