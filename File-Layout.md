@@ -4,8 +4,12 @@
 Main layout of the project. Design skills 32,768/10, eh?
 ***
 
-* <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-main.cpp">main.cpp</a>
-* * <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui.h">source/gui.h</a>
-* * * <a href="example.com">source/gui/image.h/.cpp</a>
-* * * <a href="example.com">source/gui/text.h/.cpp</a>
-* * * * <a href="example.com">source/gui/base/item.h/.cpp"</a>
+|ProjectFolder<br>
+|&emsp;|source<br>
+|&emsp;|&emsp;|gui<br>
+|&emsp;|&emsp;|&emsp;|base<br>
+|&emsp;|&emsp;|&emsp;|&emsp;File: item.cpp/.h<br>
+|&emsp;|&emsp;|&emsp;File: image.cpp/.h<br>
+|&emsp;|&emsp;|&emsp;File: text.cpp/.h<br>
+|&emsp;|&emsp;<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui.h">File: gui.h</a><br>
+|&emsp;<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-main.cpp">File: main.cpp</a>
