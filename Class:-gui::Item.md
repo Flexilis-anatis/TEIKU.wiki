@@ -8,8 +8,7 @@ An overview of the `gui::Item` class. File: <a href="https://github.com/RubberDu
 Hint: check the header files for documention on every method and property.<br><br>
 <a href="https://github.com/RubberDuckyMaster/TEIKU/blob/master/source/gui/base/item.h">![DocCapture](https://github.com/RubberDuckyMaster/test-repo/blob/master/Doc.%20Capture.PNG)</a>
 <br>
-<br>
-<br>
+***
 &emsp;The `gui::Item` class, henceforth referred to as the `Item` class, contains the basic implementation for a rectangle based construct. It is the parent of the <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Class:-gui::Text">`gui::Text`</a> and <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Class:-gui::Image">`gui::Image`</a> classes.
 <br>
 <br>
