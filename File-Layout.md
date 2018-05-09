@@ -9,7 +9,7 @@ Main layout of the project. Design skills 32,768/10, eh?
 |&emsp;|&emsp;|gui<br>
 |&emsp;|&emsp;|&emsp;|base<br>
 <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-base-item.cpp-item.h">|&emsp;|&emsp;|&emsp;|&emsp;File: item.cpp/.h</a><br>
-|&emsp;|&emsp;|&emsp;File: image.cpp/.h<br>
-|&emsp;|&emsp;|&emsp;File: text.cpp/.h<br>
+<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-base-image.cpp-image.h">|&emsp;|&emsp;|&emsp;File: image.cpp/.h</a><br>
+<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-base-text.cpp-text.h">|&emsp;|&emsp;|&emsp;File: text.cpp/.h</a><br>
 <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui.h">|&emsp;|&emsp;File: gui.h</a><br>
 <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-main.cpp">|&emsp;File: main.cpp</a>
