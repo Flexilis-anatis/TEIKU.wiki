@@ -1,0 +1,5 @@
+<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Directory: source/gui">&emsp;|gui<br></a>
+<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Directory: source/gui/base">&emsp;|&emsp;|base<br></a>
+<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-base-item.cpp-item.h">&emsp;|&emsp;|&emsp;File: item.cpp/.h</a><br>
+<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-base-image.cpp-image.h">&emsp;|&emsp;File: image.cpp/.h</a><br>
+<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-base-text.cpp-text.h">&emsp;|&emsp;File: text.cpp/.h</a><br>
