@@ -3,6 +3,8 @@
 
 Main source code of the project. Contains everything but <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-main.cpp">main.cpp</a>, the file that will actually launch the application when I'm finished.<br>
 
+<h3><a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File-Layout">Parent Directory: Project Folder</a></h3>
+
 ***
 
 <h3><a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Directory:-source">|source<br></a>
