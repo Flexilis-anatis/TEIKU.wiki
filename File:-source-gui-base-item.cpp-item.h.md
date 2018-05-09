@@ -1,0 +1,17 @@
+<h2>TEIKU File: source/gui/base/item.cpp+item.h</h2>
+<h6>Last updated: 09/05/2018</h6>
+
+Contains the class <a href="example.com">`gui::Item`</a>
+
+Member of `namespace gui`. Rectangle based base class that holds an X, Y, width, and height.
+
+***
+
+Children:<br>
+&emsp;<a href="example.com">File: image.cpp/.h</a><br>
+&emsp;<a href="example.com">File: text.cpp/.h</a>
+
+***
+
+Exact includes:<br>
+&emsp;<a href="https://sfml-dev.org">`#include <SFML/Graphics.hpp>`</a>
