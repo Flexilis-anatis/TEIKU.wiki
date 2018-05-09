@@ -8,4 +8,4 @@ I'm going to do it entirely in <a href="https://sfml-dev.org">SFML (Simple Fast 
 ***
 
 * <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File-Layout">File Layout</a>
-* <a href="example.com">List of all classes</a>
+* <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/TEIKU-Classes">List of all classes</a>
