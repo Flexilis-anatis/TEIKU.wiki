@@ -1,9 +1,11 @@
-<h2>Directory: source/gui</h2>
-<h6>Last Updated: 09/05/2018</h6>
+## Directory: source/gui
+###### Last Updated: 10/05/2018
 
 Contains all low-level GUI classes, such as basic text rendering classes.
 
-<h3><a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Directory:-source">Parent Directory: source</a></h3>
+## [Click to view folder](https://github.com/RubberDuckyMaster/TEIKU/blob/master/source/gui)
+
+### [Parent Directory: source](https://github.com/RubberDuckyMaster/TEIKU/wiki/Directory:-source)
 
 ***
 
