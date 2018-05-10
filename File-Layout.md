@@ -1,9 +1,9 @@
-<h2>TEIKU File Layout</h2>
-<h6>Last Updated: 09/05/2018</h6>
+## TEIKU File Layout
+###### Last Updated: 09/05/2018
 
-Main layout of the project. Design skills 32,768/10, eh?
+Main layout of the project.
 
-***
+## [Click to view this folder](https://github.com/RubberDuckyMaster/TEIKU/)
 
 <h3><a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File-Layout/">|ProjectFolder</a><br>
 <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Directory:-source">|&emsp;|source</a><br>
