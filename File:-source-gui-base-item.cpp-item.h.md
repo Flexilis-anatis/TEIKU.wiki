@@ -8,8 +8,8 @@ Member of `namespace gui`. Rectangle based base class that holds an X, Y, width,
 ***
 
 Children:<br>
-&emsp;<a href="example.com">File: image.cpp/.h</a><br>
-&emsp;<a href="example.com">File: text.cpp/.h</a>
+&emsp;<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-image.cpp-image.h">File: image.cpp/.h</a><br>
+&emsp;<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-text.cpp-text.h">File: text.cpp/.h</a>
 
 ***
 
