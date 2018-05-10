@@ -3,7 +3,7 @@
 
 Contains the class <a href="http://example.com">`gui::Text`</a>
 
-Member of `namespace gui`. Child of <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-base-item.cpp-item.h">source/gui/base/item.cpp+item.h</a>. Extension upon <a href="example.com">`gui::Item`</a> that allows for displaying text.
+Member of `namespace gui`. Child of <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-base-item.cpp-item.h">source/gui/base/item.cpp+item.h</a>. Extension upon <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Class:-gui::Item">`gui::Item`</a> that allows for displaying text.
 
 ***
 
