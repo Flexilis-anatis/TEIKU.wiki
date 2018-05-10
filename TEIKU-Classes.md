@@ -1,10 +1,13 @@
-<h2>TEIKU Classes</h2>
-<h6>Last Updated: 09/05/2018</h6>
+## TEIKU Classes
+###### Last Updated: 09/05/2018
 
 List of all classes in the TEIKU project.
 
 ***
 
-* <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Class:-gui::Item">`gui::Item`</a>
-* <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Class:-gui::Image">`gui::Image`</a>
-* <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Class:-gui::Text">`gui::Text`</a>
+### [source/gui/base/item.h](https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-base-item.cpp-item.h)<br>&emsp;[`gui::Item`](https://github.com/RubberDuckyMaster/TEIKU/wiki/Class:-gui::Item)
+
+
+### [source/gui/image.h](https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-image.cpp-image.h)<br>&emsp;[`gui::Image`](https://github.com/RubberDuckyMaster/TEIKU/wiki/Class:-gui::Image)
+
+### [source/gui/text.h](https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-text.cpp-text.h)<br>&emsp;[`gui::Text`](https://github.com/RubberDuckyMaster/TEIKU/wiki/Class:-gui::Text)
