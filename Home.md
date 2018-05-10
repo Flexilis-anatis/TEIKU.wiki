@@ -10,7 +10,7 @@ I'm going to do it entirely in <a href="https://sfml-dev.org">SFML (Simple Fast 
 
 ## Libraries
 
-### <a href="https://sfml-dev.org">![](https://www.sfml-dev.org/download/goodies/sfml-logo-small.png)<br><br><a href="https://sfml-dev.org">SFML - Simple and Fast Multimedia Library</a><br>&emsp;An excellent 2D game library. Used for loading fonts/images, creating windows, displaying text and...<br>&emsp;well, basically everything. Not the best library for designing text editors, but I like a challenge!
+### <a href="https://sfml-dev.org">![](https://www.sfml-dev.org/download/goodies/sfml-logo-small.png)<br><br><a href="https://sfml-dev.org">SFML - Simple and Fast Multimedia Library</a><br>An excellent 2D game library. Used for loading fonts/images, creating windows, displaying text and...<br>well, basically everything. Not the best library for designing text editors, but I like a challenge!
 
 ***
 
