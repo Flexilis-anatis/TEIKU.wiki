@@ -1,9 +1,11 @@
-<h2>Directory: source/gui/base</h2>
-<h6>Last Updated: 09/05/2018</h6>
+## Directory: source/gui/base
+###### Last Updated: 10/05/2018
 
-Contains all the really low-level stuff even most basic GUI-stuff needs. At the time of writing, all it contains is the base GUI class, in <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-base-item.cpp-item.h">item.cpp/.h</a>
+Contains all the really low-level stuff even most basic GUI-stuff needs. At the time of writing, all it contains is the base GUI class, in [item.cpp/.h](https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-base-item.cpp-item.h)
 
-<h3><a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Directory:-source-gui-base">Parent Directory: source/gui</a></h3>
+## [Click to view this folder](https://github.com/RubberDuckyMaster/TEIKU/blob/master/source/gui/base)
+
+### [Parent Directory: source/gui](https://github.com/RubberDuckyMaster/TEIKU/wiki/Directory:-source-gui)
 
 ***
 
