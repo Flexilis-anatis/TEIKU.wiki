@@ -1,9 +1,11 @@
-<h2>TEIKU Directory: source</h2>
-<h6>Last Updated: 09/05/2018</h6>
+## TEIKU Directory: source
+###### Last Updated: 09/05/2018
 
 Main source code of the project. Contains everything but <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-main.cpp">main.cpp</a>, the file that will actually launch the application when I'm finished.<br>
 
-<h3><a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File-Layout">Parent Directory: Project Folder</a></h3>
+## [Click to view this folder](https://github.com/RubberDuckyMaster/TEIKU/blob/master/source)
+
+### [Parent Directory: Project Folder](https://github.com/RubberDuckyMaster/TEIKU/wiki/File-Layout)
 
 ***
 
