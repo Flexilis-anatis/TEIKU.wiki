@@ -14,5 +14,4 @@ An overview of the `gui::Image` class. File: <a href="https://github.com/RubberD
 The `gui::Image` class, henceforth referred to as the `Image` class, contains the basic implementation for displaying images. It is the child of the <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Class:-gui::Item">`gui::Item`</a> class.
 
 
-It is an extremely simple non-abstract class, having implemented all abstract parts of it's parent.
-The only public method in the entire class, `Image::display()` simply displays the image.
+It is an extremely simple non-abstract class. The only thing it extends upon from it's parent is the ability to load images. To display, use it's parent classes method `gui::Item::display()`.
