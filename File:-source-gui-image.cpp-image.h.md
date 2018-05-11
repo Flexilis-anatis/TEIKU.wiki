@@ -5,6 +5,8 @@ Contains the class [`gui::Image`](https://github.com/RubberDuckyMaster/TEIKU/wik
 
 Member of `namespace gui`. Child of <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-base-item.cpp-item.h">source/gui/base/item.cpp+item.h</a>. Extension upon <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Class:-gui::Item">`gui::Item`</a> that allows for displaying images.
 
+### [Source code](https://github.com/RubberDuckyMaster/TEIKU/blob/master/source/gui/image.h)
+
 ***
 
 Exact includes:<br>
