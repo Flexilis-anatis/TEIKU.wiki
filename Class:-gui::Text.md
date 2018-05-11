@@ -1,7 +1,7 @@
 <h2>TEIKU Class: gui::Text</h2>
 <h6>Last Updated: 09/05/2018</h6>
 
-An overview of the `gui::Text` class. File: <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-base-text.cpp-text.h">text.h</a>
+An overview of the `gui::Text` class. File: <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-text.cpp-text.h">source/gui/text.h</a>
 
 ***
 
