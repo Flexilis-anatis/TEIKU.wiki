@@ -15,4 +15,4 @@ I'm going to do it entirely in <a href="https://sfml-dev.org">SFML (Simple Fast 
 ***
 
 ## Getting started
-### <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File-Layout">&emsp;• Complete project file layout</a><br><a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/TEIKU-Classes">&emsp;• Every project class</a>
+### &emsp;<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File-Layout">• Complete project file layout</a><br>&emsp;<a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/TEIKU-Classes">• Every project class</a>
