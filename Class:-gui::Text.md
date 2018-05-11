@@ -13,7 +13,7 @@ The `gui::Text` class, henceforth referred to as the `Text` class, contains the 
 
 <br>
 
-It is a non-abstract class, and contains a simple text rendering system with an optional background (off by default). Centers text automatically.
+It is a non-abstract class, and contains a simple text rendering system with an optional background (off by default). It actually stores a vector of the entered text, separated by newlines so I can control the newline behavior more, because SFML lowers newlines way too much by default.
 
 <br>
 
@@ -22,6 +22,8 @@ To set the background color, use the method `Text::setRectColor(sf::Color)` (als
 Likewise, to set the font color, use the method `Text::setTextColor(sf::Color)` (again, accepts RGBA and defaults alpha to 255).
 
 <br>
+
+To change the contents of the text and recalculate everything, call `Text::setString(std::string)`. It will do... exactly what it says. It's actually what the constructor calls initially.
 
 To display, simply call the `Text::display()` method. It will automatically center the text for you and draw it to the screen.
 
