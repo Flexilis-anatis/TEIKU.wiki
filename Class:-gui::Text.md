@@ -1,23 +1,31 @@
-<h2>TEIKU Class: gui::Text</h2>
-<h6>Last Updated: 09/05/2018</h6>
+## TEIKU Class: gui::Text
+###### Last Updated: 09/05/2018
 
-An overview of the `gui::Text` class. File: <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-text.cpp-text.h">source/gui/text.h</a>
+An overview of the `gui::Text` class. File: [source/gui/text.h](https://github.com/RubberDuckyMaster/TEIKU/wiki/File:-source-gui-text.cpp-text.h)
 
 ***
 
-<a href="https://github.com/RubberDuckyMaster/TEIKU/blob/master/source/gui/text.h">Check the header files for documentation on every method and property.<br><br>
-![DocCapture](https://github.com/RubberDuckyMaster/test-repo/blob/master/Doc.%20Capture.PNG)</a>
+[Check the header files for documentation on every method and property.<br><br>![code pic]</a>][source code]
+
 <br>
 
 ***
 
 The `gui::Text` class, henceforth referred to as the `Text` class, contains the basic implementation for displaying text. It is the child of the <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Class:-gui::Item">`gui::Item`</a> class.
 
+<br>
 
-It is a non-abstract class, having implemented all abstract parts of it's parent, and contains a simple text rendering system with an optional background (off by default). Centers text automatically.
+It is a non-abstract class, and contains a simple text rendering system with an optional background (off by default). Centers text automatically.
 
+<br>
 
-To set the background color, use the method `Text::setRectColor(sf::Color)` (also accepts RGBA codes, with alpha defaulting to 255). Likewise, use the method `Text::setTextColor(sf::Color)` (again, accepts RGBA and defaults alpha to 255) to set the font color.
+To set the background color, use the method `Text::setRectColor(sf::Color)` (also accepts RGBA codes, with alpha defaulting to 255). Note that this, if unset, will be `sf::Color(0,0,0,0)` (A.K.A. invisible).
 
+Likewise, to set the font color, use the method `Text::setTextColor(sf::Color)` (again, accepts RGBA and defaults alpha to 255).
+
+<br>
 
 To display, simply call the `Text::display()` method. It will automatically center the text for you and draw it to the screen.
+
+[code pic]: https://github.com/RubberDuckyMaster/test-repo/blob/master/Doc.%20Capture.PNG
+[source code]: https://github.com/RubberDuckyMaster/TEIKU/blob/master/source/gui/text.h
