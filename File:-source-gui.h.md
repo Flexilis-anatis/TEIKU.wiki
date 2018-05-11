@@ -3,6 +3,8 @@
 
 Includes all files in the source/gui directory.
 
+### [Source code](https://github.com/RubberDuckyMaster/TEIKU/blob/master/source/gui.h)
+
 ***
 
 Exact includes:<br>
