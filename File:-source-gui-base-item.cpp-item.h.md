@@ -5,6 +5,8 @@ Contains the class <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Clas
 
 Member of `namespace gui`. Rectangle based base class that holds an X, Y, width, and height.
 
+### [Source code](https://github.com/RubberDuckyMaster/TEIKU/blob/master/source/gui/base/item.h)
+
 ***
 
 Children:<br>
