@@ -7,8 +7,6 @@ An overview of the `gui::Text` class. File: [source/gui/text.h](https://github.c
 
 [Check the header files for documentation on every method and property.<br><br>![code pic]</a>][source code]
 
-<br>
-
 ***
 
 The `gui::Text` class, henceforth referred to as the `Text` class, contains the basic implementation for displaying text. It is the child of the <a href="https://github.com/RubberDuckyMaster/TEIKU/wiki/Class:-gui::Item">`gui::Item`</a> class.
