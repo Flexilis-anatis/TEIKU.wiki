@@ -3,6 +3,8 @@
 
 Contains main function and main doc comment. Currently empty, but eventually going to run the program.
 
+### [Source code](https://github.com/RubberDuckyMaster/TEIKU/blob/master/main.cpp)
+
 ***
 
 Exact includes:<br>
